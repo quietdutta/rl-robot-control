@@ -1,0 +1,23 @@
+# Trained model weights — can be large and are fully reproducible
+checkpoints/
+
+# Generated training artefacts
+logs/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Evaluation outputs (regenerate with evaluate.py)
+rollout.png
+
+# Claude Code project memory (local only)
+.claude/
+
+# Common editor / OS noise
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
